@@ -1,86 +1,74 @@
 # AuthorityHatch
 
-**Evidence-Backed SME Growth Publication & Verified Business Credibility Platform**
+**Light Gold Authority - Evidence-Backed SME Publication, Verified Business Portfolio & Startup Opportunity Platform**
 
-[![Status: Draft / Pre-Launch](https://img.shields.io/badge/Status-Draft%20%2F%20Pre--Launch-D97706?style=flat-square)](#5-rollout--validation-gates-90-day-plan)
-[![Owner: AIwithTahir](https://img.shields.io/badge/Owner-AIwithTahir-111827?style=flat-square)](#3-founding-verified-ecosystem-profiles--disclosures)
-[![Branch: gemini-advisory](https://img.shields.io/badge/Advisory%20Branch-gemini--advisory-1D4ED8?style=flat-square)](#2-gemini-advisory-branch-workflow)
+[![Status: Draft / Pre-Launch](https://img.shields.io/badge/Status-Draft%20%2F%20Pre--Launch-B88A1E?style=flat-square)](#rollout--validation-gates)
+[![Advisory Branch: gemini-advisory](https://img.shields.io/badge/Branch-gemini--advisory-141210?style=flat-square)](#gemini-advisory--business-development-workspace)
+[![Owner: AIwithTahir](https://img.shields.io/badge/Owner-AIwithTahir-8F6A12?style=flat-square)](#founding-verified-business-profiles)
 [![Repository: GitHub](https://img.shields.io/badge/GitHub-tahirshah45--ux%2Fauthorityhatch-181717?style=flat-square&logo=github)](https://github.com/tahirshah45-ux/authorityhatch)
 
-> **Governance Notice:** AuthorityHatch (working name; domain/trademark check pending) is owned and built by **AIwithTahir**. No old Blogger content has been deleted, no domain purchased, no billing activated, and no post auto-published. Authority means verified facts, expertise, and transparent citations—never purchased rankings or pay-to-verify scores.
+[Architecture](#dual-track-architecture) · [Design System](DESIGN.md) · [Business Drafts](#gemini-advisory--business-development-workspace) · [SEO & Robots](03-production-handoff/SEO_ROBOTS_SCHEMA_FOUNDATION.md) · [Handoff Gate](03-production-handoff/HANDOFF_CHECKLIST.md)
+
+> **Governance Notice:** AuthorityHatch (working name; domain and trademark check pending) is owned and built by **AIwithTahir**. No old Blogger content has been deleted, no domain purchased, no billing activated, and no post auto-published. Authority means verified facts, transparent ownership, and clean search indexing - never paid rankings.
 
 ---
 
-## 1. Mission & Dual-Track Architecture
+## Dual-Track Architecture
 
-Small and medium business owners struggle to separate real operational software and trustworthy providers from hype and paid listicles. **AuthorityHatch** strictly separates its editorial pilot from its multi-tenant SaaS portal:
-
-| Track | Channel / Stack | Scope & Core Routes | Timeline |
+| Track | Stack & Surface | Core Routes | Timeline |
 | :--- | :--- | :--- | :--- |
-| **Track 1 · Editorial Publication** | Blogger Pilot (OAuth API, draft-only at start) | `/`, `/guides`, `/comparisons`, `/case-studies`, `/tools`, `/interviews`, `/about`, `/editorial-policy`, `/corrections`, `/privacy`, `/terms`, `/contact` | Days 1–30 |
-| **Track 2 · First-Party SaaS Portal** | Dedicated First-Party Web App + Scoped APIs | `/directory`, `/business/[slug]`, `/claim`, `/pricing`, `/dashboard`, `/dashboard/analytics`, `/dashboard/inquiries`, `/developers/api` | Days 31–90 |
+| **Track 1 - Editorial Publication** | Blogger Pilot (OAuth API, draft-only at start) | `/`, `/blog`, `/guides`, `/comparisons`, `/case-studies`, `/about`, `/editorial-policy`, `/corrections` | Days 1-30 |
+| **Track 2 - Verified Authority Platform** | Dedicated First-Party Web App + Scoped APIs | `/directory`, `/business/[slug]`, `/opportunities`, `/claim`, `/seo-foundation`, `/dashboard`, `/developers/api` | Days 31-90 |
 
 ---
 
-## 2. Gemini Advisory Branch Workflow
+## Gemini Advisory & Business Development Workspace
 
-To keep `main` strictly Founder-gated while allowing continuous advisory work, all Gemini drafts, interactive previews, and production-ready handoffs live on the dedicated **`gemini-advisory`** branch in three staged folders:
+All advisory work, website design specs, interactive previews, and per-business Business Development (BD) drafts live on the **`gemini-advisory`** branch so `main` stays Founder-gated:
 
 ```text
 authorityhatch/ (branch: gemini-advisory)
-├── README.md                                  # Project overview & branch governance
+├── README.md                                          # Scannable platform overview & navigation
+├── DESIGN.md                                          # Light Gold Authority design system
 ├── 01-drafts/
-│   └── website-architecture-spec.md           # Sitemap, Editorial Trust tokens & wireframes
+│   ├── website-architecture-spec.md                   # Dual-track sitemap & wireframe spec
+│   └── businesses/                                    # Per-business Advisory + BD drafts (Notion-aligned)
+│       ├── aiwithtahir-advisory-bd.md
+│       ├── 911makers-advisory-bd.md
+│       ├── toolhatch-advisory-bd.md
+│       ├── seohatch-advisory-bd.md
+│       └── authorityhatch-advisory-bd.md
 ├── 02-previews/
-│   └── authorityhatch_prototype.html          # Clickable HTML prototype (4 verified profiles)
+│   └── authorityhatch_website.html                    # Full Light Gold Authority clickable prototype
 └── 03-production-handoff/
-    └── HANDOFF_CHECKLIST.md                   # QA, security & Founder sign-off gate for main
+    ├── HANDOFF_CHECKLIST.md                           # Pre-merge Founder / Dot / Codex gate
+    └── SEO_ROBOTS_SCHEMA_FOUNDATION.md                # robots.txt, sitemap.xml & JSON-LD specs
 ```
-
-**Promotion Rule:** `01-drafts/` → `02-previews/` (visual & functional QA) → `03-production-handoff/` (signed off by Founder / Dot / Codex) → Pull Request from `gemini-advisory` into `main`.
 
 ---
 
-## 3. Founding Verified Ecosystem Profiles & Disclosures
+## Founding Verified Business Profiles
 
 | Profile | Official URL | Role | Public Disclosure | Verified Grounding |
 | :--- | :--- | :--- | :--- | :--- |
-| **AIwithTahir** | [aiwithtahir.com](https://aiwithtahir.com) | Technology Business & Platform Owner | Founder-led tech business (LLC not registered) | Nora infrastructure, B.A.T.T.L.E agent ops, Founder CRM (`7faace7` QA PASS) |
-| **911MAKERS** | [911makers.com](https://911makers.com) | Independent Global Digital Agency | Independent operating business; portfolio relationship disclosed | Active 90-day GSC SEO pilot (16 Dec 2026 – 15 Mar 2027), 19-point pre-launch gate |
-| **ToolHatch** | [toolhatch.net](https://toolhatch.net) | Free Utility & Calculator SaaS | Portfolio product under AIwithTahir | 58 utility entries in source registry; supplies Tuesday tutorial tools |
-| **SEOHatch** | *Open-source engine (standalone domain pending)* | AI SEO & GEO/AEO Audit Engine | Portfolio engine under AIwithTahir | Real-data GSC & crawler auditing; zero guaranteed-ranking claims |
+| **AIwithTahir** | [aiwithtahir.com](https://aiwithtahir.com) | Platform Owner & Tech Business | Founder-led tech business (LLC not registered) | Nora infrastructure, B.A.T.T.L.E agent ops, Founder CRM (`7faace7` QA PASS) |
+| **911MAKERS** | [911makers.com](https://911makers.com) | Independent Global Digital Agency | Independent operating business; portfolio relationship disclosed | 74 unique designs from 24 clients; operating since 2016; active 90-day GSC SEO pilot |
+| **ToolHatch** | [toolhatch.net](https://toolhatch.net) | Free Utility & Calculator SaaS | Portfolio product under AIwithTahir | 58 utility entries in source registry; Dec 28 GSC snapshot: 680 impressions, 71 indexed |
+| **SEOHatch** | *Standalone domain pending* | AI SEO & GEO/AEO Audit Engine | Portfolio engine under AIwithTahir | 19-point pre-launch gate; real-data GSC auditing; zero guaranteed-ranking claims |
 
 ---
 
-## 4. Editorial Trust Design System
+## Rollout & Validation Gates
 
-- **Palette:** Charcoal Ink `#111827` · Warm Paper `#FAF9F6` · Surface White `#FFFFFF` · Editorial Cobalt `#1D4ED8` · Trust Emerald `#059669` (*strictly verified facts*) · Caution Amber `#D97706` (*disclosures & unclaimed notices*).
-- **Typography:** `Newsreader` / `Georgia` (editorial serif) · `Inter` (UI/directory) · `JetBrains Mono` (metrics/API specs).
-- **Anti-Deception Badge Rule:** Verified profiles show an Emerald `Verified Ownership` badge with a dated Public Verification Fact Ledger; unclaimed listings show a neutral gray `Unclaimed · Not Verified` badge and explicit disclaimer banner.
-
----
-
-## 5. Rollout & Validation Gates (90-Day Plan)
-
-| Phase | Core Deliverables | Validation Target (Hypothesis, Not Forecast) |
+| Phase | Deliverables | Validation Target (Hypothesis, Not Forecast) |
 | :--- | :--- | :--- |
-| **Days 1–7** | Read-only Blogger audit & XML/theme backup; niche/brand confirmation; 10-topic queue | Baseline verified, 10 candidate topics, 5 reviewed drafts |
-| **Days 8–30** | Manual editorial publishing (3–5 reviewed posts/wk); GSC & analytics setup | 15–20 useful articles, baseline GSC metrics, first 10 opt-in users |
-| **Days 31–60** | Free directory prototype, manual business verification, first-party portal prototype | 30–40 total articles, 25 claimed profiles, 10 feedback interviews |
-| **Days 61–90** | Analytics, attribution, paid-tier & scoped API prototype, Founder review | 45–60 useful articles, 50 claimed profiles, 10 paid-pilot EOIs |
+| **Days 1-7** | Read-only Blogger audit & full XML/theme backup; Light Gold prototype sign-off; 10-topic queue | Baseline verified, 10 candidate topics, 5 reviewed drafts |
+| **Days 8-30** | Manual editorial publishing (3-5 reviewed posts/wk); GSC, robots.txt & JSON-LD validation | 15-20 useful articles, baseline GSC clicks/impressions, first 10 opt-in users |
+| **Days 31-60** | Verified business cards, owner profile cards, startup opportunities hub & manual verification | 30-40 total articles, 25 claimed profiles, 10 founder interviews |
+| **Days 61-90** | Analytics, attribution, retention tracking, gated paid-pilot & scoped API prototype | 45-60 useful articles, 50 claimed profiles, 10 paid-pilot EOIs |
 
-> **Paid Pilot Gate:** No paid subscriptions (`$9` / `$19` / `$49`) activate until AuthorityHatch reaches **1,000+ measured monthly organic sessions** and **50+ credible claimed profiles**, with explicit Founder approval.
-
----
-
-## 6. Local Preview
-
-```bash
-git clone -b gemini-advisory https://github.com/tahirshah45-ux/authorityhatch.git
-cd authorityhatch
-# Open 02-previews/authorityhatch_prototype.html in any modern browser
-```
+> **Paid Pilot Gate:** No paid subscriptions activate until AuthorityHatch reaches **1,000+ measured monthly organic sessions** and **50+ credible claimed profiles**, with explicit Founder approval.
 
 ---
 
-*Maintained under **AIwithTahir** ([github.com/tahirshah45-ux/authorityhatch](https://github.com/tahirshah45-ux/authorityhatch)) · Advisory Branch (`gemini-advisory`) curated by Gemini (1 January 2027).*
+*Maintained under **AIwithTahir** ([github.com/tahirshah45-ux/authorityhatch](https://github.com/tahirshah45-ux/authorityhatch)) - Advisory & Business Development branch (`gemini-advisory`) by Gemini (1 January 2027).*
