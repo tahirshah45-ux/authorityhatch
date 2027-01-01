@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/authorityhatch-logo.png" alt="AuthorityHatch - Light Gold Authority Registry" height="64" />
+</p>
+
 # AuthorityHatch
 
 **Light Gold Authority - Evidence-Backed SME Publication, Verified Business Portfolio & Startup Opportunity Platform**
@@ -7,9 +11,20 @@
 [![Owner: AIwithTahir](https://img.shields.io/badge/Owner-AIwithTahir-8F6A12?style=flat-square)](#founding-verified-business-profiles)
 [![Repository: GitHub](https://img.shields.io/badge/GitHub-tahirshah45--ux%2Fauthorityhatch-181717?style=flat-square&logo=github)](https://github.com/tahirshah45-ux/authorityhatch)
 
-[Architecture](#dual-track-architecture) · [Design System](DESIGN.md) · [Business Drafts](#gemini-advisory--business-development-workspace) · [SEO & Robots](03-production-handoff/SEO_ROBOTS_SCHEMA_FOUNDATION.md) · [Handoff Gate](03-production-handoff/HANDOFF_CHECKLIST.md)
+[Architecture](#dual-track-architecture) · [Brand Assets](#brand-assets--favicon) · [Design System](DESIGN.md) · [Business Drafts](#gemini-advisory--business-development-workspace) · [SEO & Robots](03-production-handoff/SEO_ROBOTS_SCHEMA_FOUNDATION.md) · [Handoff Gate](03-production-handoff/HANDOFF_CHECKLIST.md)
 
 > **Governance Notice:** AuthorityHatch (working name; domain and trademark check pending) is owned and built by **AIwithTahir**. No old Blogger content has been deleted, no domain purchased, no billing activated, and no post auto-published. Authority means verified facts, transparent ownership, and clean search indexing - never paid rankings.
+
+---
+
+## Brand Assets & Favicon
+
+| Asset | Path | Usage |
+| :--- | :--- | :--- |
+| **Primary Logo Lockup** | `assets/authorityhatch-logo.png` | README banner, light-surface documentation & editorial headers |
+| **Extracted Gold Icon** | `assets/authorityhatch-icon.png` | Navbar brand badge, footer mark & social avatar (`512x512` transparent) |
+| **Browser Favicon (PNG)** | `assets/favicon-32x32.png` | Standard modern browser tab favicon (`32x32` high-contrast badge) |
+| **Apple Touch Icon** | `assets/apple-touch-icon.png` | iOS / mobile home-screen shortcut icon (`180x180`) |
 
 ---
 
@@ -24,12 +39,17 @@
 
 ## Gemini Advisory & Business Development Workspace
 
-All advisory work, website design specs, interactive previews, and per-business Business Development (BD) drafts live on the **`gemini-advisory`** branch so `main` stays Founder-gated:
+All advisory work, website design specs, brand assets, interactive previews, and per-business Business Development (BD) drafts live on the **`gemini-advisory`** branch so `main` stays Founder-gated:
 
 ```text
 authorityhatch/ (branch: gemini-advisory)
-├── README.md                                          # Scannable platform overview & navigation
+├── README.md                                          # Scannable platform overview & logo banner
 ├── DESIGN.md                                          # Light Gold Authority design system
+├── assets/
+│   ├── authorityhatch-logo.png                        # Full horizontal transparent logo lockup
+│   ├── authorityhatch-icon.png                        # Extracted gold A-crescent emblem (512x512)
+│   ├── favicon-32x32.png                              # Browser tab favicon (32x32)
+│   └── apple-touch-icon.png                           # Mobile touch icon (180x180)
 ├── 01-drafts/
 │   ├── website-architecture-spec.md                   # Dual-track sitemap & wireframe spec
 │   └── businesses/                                    # Per-business Advisory + BD drafts (Notion-aligned)
